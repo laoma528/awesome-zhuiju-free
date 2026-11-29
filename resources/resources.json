@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "version": 1,
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-29",
   "resources": [
     {
       "id": "duoduo-yingshi",
@@ -5560,7 +5560,7 @@
     {
       "id": "ys-cxkjg-cn-39",
       "name": "创享影视",
-      "url": "https://ys.cxkjg.cn/",
+      "url": "https://cxys1.top/",
       "category": "online_video",
       "summary": "无广告三网高峰秒播（@zxaay贡献）",
       "summary_short": "无广告三网高峰秒播（@zxaay贡献）",

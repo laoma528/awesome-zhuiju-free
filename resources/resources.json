@@ -1,8 +1,51 @@
 {
   "$schema": "./schema.json",
   "version": 1,
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-11",
   "resources": [
+    {
+      "id": "duoduo-yingshi",
+      "name": "多多影视",
+      "url": "https://dduotv01.top/",
+      "category": "online_video",
+      "summary": "永久发布地址 `duoduozhuiju.com`",
+      "summary_short": "永久发布地址 `duoduozhuiju.com`",
+      "tags": [
+        "在线影视"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 5,
+        "speed": 5,
+        "clean": 5,
+        "stable": 5,
+        "ease": 5
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "unknown",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "pending",
+        "last_checked": "2026-11-27",
+        "method": "manual",
+        "notes": "按维护者提供的名称、网址、简介及五星要求收录。"
+      },
+      "source": {
+        "submitted_by": "maintainer",
+        "added_at": "2026-11-27"
+      },
+      "featured": true,
+      "featured_order": 1
+    },
     {
       "id": "haopianwang",
       "name": "好片严选",
@@ -1613,10 +1656,10 @@
         ]
       },
       "scores": {
-        "more": 4.5,
+        "more": 4,
         "speed": 4,
-        "clean": 5,
-        "stable": 4.8,
+        "clean": 4,
+        "stable": 4,
         "ease": 3.8
       },
       "risks": {
@@ -3439,8 +3482,8 @@
       "featured_order": 1,
       "github": {
         "full_name": "mtvpls/MoonTVPlus",
-        "stars": 3772,
-        "pushed_at": "2026-11-22T12:57:23Z"
+        "stars": 3913,
+        "pushed_at": "2026-12-02T12:23:02Z"
       }
     },
     {
@@ -3489,7 +3532,7 @@
       "featured_order": 2,
       "github": {
         "full_name": "Hiram-Wong/zyfun",
-        "stars": 9181,
+        "stars": 9233,
         "pushed_at": "2026-06-25T14:11:54Z"
       }
     },
@@ -3539,7 +3582,7 @@
       "featured_order": 3,
       "github": {
         "full_name": "Guovin/iptv-api",
-        "stars": 26254,
+        "stars": 26465,
         "pushed_at": "2026-10-14T01:21:43Z"
       }
     },
@@ -3589,8 +3632,8 @@
       "featured_order": 4,
       "github": {
         "full_name": "iptv-org/iptv",
-        "stars": 144532,
-        "pushed_at": "2026-11-23T00:12:50Z"
+        "stars": 145972,
+        "pushed_at": "2026-12-07T00:12:54Z"
       }
     },
     {
@@ -3639,7 +3682,7 @@
       "featured_order": 5,
       "github": {
         "full_name": "fish2018/pansou",
-        "stars": 15338,
+        "stars": 15494,
         "pushed_at": "2026-10-12T06:00:52Z"
       }
     },
@@ -3689,7 +3732,7 @@
       "featured_order": 6,
       "github": {
         "full_name": "jiangrui1994/CloudSaver",
-        "stars": 9475,
+        "stars": 9504,
         "pushed_at": "2026-11-21T15:23:55Z"
       }
     },
@@ -3739,7 +3782,7 @@
       "featured_order": 7,
       "github": {
         "full_name": "Cp0204/quark-auto-save",
-        "stars": 3122,
+        "stars": 3152,
         "pushed_at": "2026-07-09T11:44:49Z"
       }
     },
@@ -3789,8 +3832,8 @@
       "featured_order": 8,
       "github": {
         "full_name": "open-ani/animeko",
-        "stars": 22011,
-        "pushed_at": "2026-11-22T08:51:46Z"
+        "stars": 22383,
+        "pushed_at": "2026-11-29T03:03:04Z"
       }
     },
     {
@@ -3840,8 +3883,8 @@
       "featured_order": 9,
       "github": {
         "full_name": "Predidit/Kazumi",
-        "stars": 43648,
-        "pushed_at": "2026-11-22T15:12:36Z"
+        "stars": 45370,
+        "pushed_at": "2026-12-06T15:41:42Z"
       }
     },
     {
@@ -3891,7 +3934,7 @@
       "featured_order": 10,
       "github": {
         "full_name": "MoonTechLab/Selene",
-        "stars": 2655,
+        "stars": 2673,
         "pushed_at": "2026-05-25T10:26:26Z"
       }
     },
@@ -3943,8 +3986,8 @@
       "featured_order": 11,
       "github": {
         "full_name": "fish2018/webhtv",
-        "stars": 1937,
-        "pushed_at": "2026-11-10T16:14:30Z"
+        "stars": 2004,
+        "pushed_at": "2026-12-06T06:37:13Z"
       }
     },
     {
@@ -3995,8 +4038,8 @@
       "featured_order": 12,
       "github": {
         "full_name": "Silent1566/webhtv",
-        "stars": 837,
-        "pushed_at": "2026-11-21T03:14:28Z"
+        "stars": 870,
+        "pushed_at": "2026-12-06T15:18:01Z"
       }
     },
     {
@@ -4062,10 +4105,10 @@
         ]
       },
       "scores": {
-        "more": 5,
-        "speed": 5,
-        "clean": 5,
-        "stable": 5,
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
         "ease": 5
       },
       "risks": {
@@ -4109,10 +4152,10 @@
         ]
       },
       "scores": {
-        "more": 5,
-        "speed": 5,
-        "clean": 5,
-        "stable": 5,
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
         "ease": 5
       },
       "risks": {
@@ -4155,10 +4198,10 @@
         ]
       },
       "scores": {
-        "more": 5,
-        "speed": 5,
-        "clean": 5,
-        "stable": 5,
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
         "ease": 5
       },
       "risks": {
@@ -4203,10 +4246,10 @@
         ]
       },
       "scores": {
-        "more": 5,
-        "speed": 5,
-        "clean": 5,
-        "stable": 5,
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
         "ease": 5
       },
       "risks": {
@@ -4229,6 +4272,51 @@
       "featured_order": 2
     },
     {
+      "id": "yingshi-box-collection",
+      "name": "影视Box合集",
+      "url": "https://b.zhuiju.me/p/34",
+      "category": "player",
+      "summary": "空壳安装包大合集，长期更新",
+      "summary_short": "空壳安装包大合集，长期更新",
+      "tags": [
+        "TVBox",
+        "影视仓",
+        "Android TV"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 5,
+        "speed": 5,
+        "clean": 5,
+        "stable": 5,
+        "ease": 5
+      },
+      "risks": {
+        "copyright": "unknown",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "verified",
+        "last_checked": "2026-11-27",
+        "method": "manual",
+        "notes": "已核对文章可访问，正文包含 6 款软件的 24 个网盘入口。"
+      },
+      "source": {
+        "submitted_by": "maintainer",
+        "added_at": "2026-11-27"
+      },
+      "featured": true,
+      "featured_order": 1
+    },
+    {
       "id": "yingshicang-player",
       "name": "影视仓",
       "url": "https://b.zhuiju.me/p/15",
@@ -4248,10 +4336,10 @@
         ]
       },
       "scores": {
-        "more": 5,
-        "speed": 5,
-        "clean": 5,
-        "stable": 5,
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
         "ease": 5
       },
       "risks": {
@@ -4400,7 +4488,7 @@
       "featured": true,
       "github": {
         "full_name": "sky22333/sky-tv",
-        "stars": 144,
+        "stars": 152,
         "pushed_at": "2026-10-03T04:30:08Z"
       }
     },
@@ -4452,8 +4540,8 @@
       "featured_order": 14,
       "github": {
         "full_name": "FongMi/TV",
-        "stars": 10732,
-        "pushed_at": "2026-11-22T05:56:04Z"
+        "stars": 10992,
+        "pushed_at": "2026-12-06T16:26:09Z"
       }
     },
     {
@@ -5173,8 +5261,8 @@
       "featured": true,
       "github": {
         "full_name": "czy0729/Bangumi",
-        "stars": 6272,
-        "pushed_at": "2026-11-22T19:10:55Z"
+        "stars": 6314,
+        "pushed_at": "2026-12-06T07:16:46Z"
       }
     },
     {
@@ -5478,7 +5566,7 @@
     {
       "id": "ys-cxkjg-cn-39",
       "name": "创享影视",
-      "url": "https://ys.cxkjg.cn/",
+      "url": "https://cxys1.top/",
       "category": "online_video",
       "summary": "无广告三网高峰秒播（@zxaay贡献）",
       "summary_short": "无广告三网高峰秒播（@zxaay贡献）",
@@ -5561,8 +5649,8 @@
       "featured": true,
       "github": {
         "full_name": "buhanzhe/NativeWasmTv",
-        "stars": 502,
-        "pushed_at": "2026-11-21T08:04:07Z"
+        "stars": 564,
+        "pushed_at": "2026-12-05T03:20:17Z"
       }
     },
     {
@@ -5610,8 +5698,8 @@
       "featured": true,
       "github": {
         "full_name": "qfw66/xiugou-tv",
-        "stars": 306,
-        "pushed_at": "2026-11-22T15:08:52Z"
+        "stars": 502,
+        "pushed_at": "2026-12-06T00:27:27Z"
       }
     },
     {
@@ -5783,8 +5871,8 @@
       "featured": true,
       "github": {
         "full_name": "incldue/CineFlow",
-        "stars": 573,
-        "pushed_at": "2026-11-22T11:29:13Z"
+        "stars": 612,
+        "pushed_at": "2026-12-05T11:10:12Z"
       }
     },
     {
@@ -5830,9 +5918,140 @@
       "featured": true,
       "github": {
         "full_name": "laoma528/ProdClub",
-        "stars": 95,
-        "pushed_at": "2026-11-27T05:04:37Z"
+        "stars": 195,
+        "pushed_at": "2026-12-06T02:17:16Z"
       }
+    },
+    {
+      "id": "juchangtv-cc-76",
+      "name": "剧场tv",
+      "url": "https://www.juchangtv.cc/",
+      "category": "online_video",
+      "summary": "热门短剧与连载剧集免费在线剧场\n星级标为  5星",
+      "summary_short": "星级标为 5星",
+      "tags": [
+        "在线影视"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-10",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-10，中国大陆。 维护者补充：星级标为  5星 提交者风险说明：站长自荐（已披露利益关系）；免费在线播放、无强制登录与诱导下载；请遵守当地法律法规。"
+      },
+      "source": {
+        "submitted_by": "@zuixindizhi001",
+        "added_at": "2026-12-11"
+      },
+      "featured": true
+    },
+    {
+      "id": "github-com-72",
+      "name": "猫窝 Meow",
+      "url": "https://github.com/upchr/meow",
+      "category": "open_source",
+      "summary": "GPL-3.0 开源跨端影视客户端宿主，TV/手机/PC/NAS 同源同进度。",
+      "summary_short": "GPL3.0 开源跨端影视客户端宿主，TV/手机/PC/NAS 同源同进度。",
+      "tags": [
+        "开源项目"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "unknown",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "low"
+      },
+      "verification": {
+        "status": "recommended",
+        "last_checked": "2026-12-08",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-08，中国大陆。 提交者风险说明：- 广告/跳转/诱导下载：无。项目不含任何影视内容或站点数据，不内置任何 APK 下载诱导。\n- 隐私：不需要登录，不收集账号信息；后端地址与源配置均由用户自行导入。\n- 版权：本项目是空壳播放器，内容全部来自用户自行导入的第三方源，项目本身不提供任何资源。\n- 支付：无付费、无捐赠入口。\n- 说明：源码完全公开可审计（GPL-3.0），Release 包由 GitHub Actions 从公开源码构建。"
+      },
+      "source": {
+        "submitted_by": "@upchr",
+        "added_at": "2026-12-11"
+      },
+      "featured": true,
+      "github": {
+        "full_name": "upchr/meow",
+        "stars": 39,
+        "pushed_at": "2026-12-11T08:05:39Z"
+      }
+    },
+    {
+      "id": "uulook-top-70",
+      "name": "UU影视",
+      "url": "https://uulook.top/",
+      "category": "video_app",
+      "summary": "- 精选高清影视资源，涵盖电影、剧集、综艺，内容持续更新不断线。\n- 智能预缓存引擎，秒开不卡顿，即使网速波动也保持流畅播放。\n- 支持从不同的站点加载视频，按照不同的网络条件推荐更优的资源。\n- 零广告骚扰，无捆绑安装，不收集无关隐私，体验干净纯粹。\n- 间模式，可跟随系统变换模式，保护强光对眼睛的刺激。",
+      "summary_short": "精选高清影视资源，涵盖电影、剧集、综艺，内容持续更新不断线。 智能预缓存引擎，秒",
+      "tags": [
+        "影视APP"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-06",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-06，中国大陆。 提交者风险说明：无广告、无跳转、无诱导下载，没有支付功能"
+      },
+      "source": {
+        "submitted_by": "@shocklele",
+        "added_at": "2026-12-11"
+      },
+      "featured": true
     }
   ]
 }

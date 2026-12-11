@@ -6010,6 +6010,48 @@
         "stars": 39,
         "pushed_at": "2026-12-11T08:05:39Z"
       }
+    },
+    {
+      "id": "uulook-top-70",
+      "name": "UU影视",
+      "url": "https://uulook.top/",
+      "category": "video_app",
+      "summary": "- 精选高清影视资源，涵盖电影、剧集、综艺，内容持续更新不断线。\n- 智能预缓存引擎，秒开不卡顿，即使网速波动也保持流畅播放。\n- 支持从不同的站点加载视频，按照不同的网络条件推荐更优的资源。\n- 零广告骚扰，无捆绑安装，不收集无关隐私，体验干净纯粹。\n- 间模式，可跟随系统变换模式，保护强光对眼睛的刺激。",
+      "summary_short": "精选高清影视资源，涵盖电影、剧集、综艺，内容持续更新不断线。 智能预缓存引擎，秒",
+      "tags": [
+        "影视APP"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-06",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-06，中国大陆。 提交者风险说明：无广告、无跳转、无诱导下载，没有支付功能"
+      },
+      "source": {
+        "submitted_by": "@shocklele",
+        "added_at": "2026-12-11"
+      },
+      "featured": true
     }
   ]
 }

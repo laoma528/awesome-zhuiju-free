@@ -5969,8 +5969,8 @@
       "name": "猫窝 Meow",
       "url": "https://github.com/upchr/meow",
       "category": "open_source",
-      "summary": "GPL-3.0 开源跨端影视客户端宿主，TV/手机/PC/NAS 同源同进度。",
-      "summary_short": "GPL3.0 开源跨端影视客户端宿主，TV/手机/PC/NAS 同源同进度。",
+      "summary": "GPL3.0 开源跨端影视客户端宿主",
+      "summary_short": "GPL3.0 开源跨端影视客户端宿主",
       "tags": [
         "开源项目"
       ],

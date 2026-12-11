@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-10-31",
+  "updated_at": "2026-12-11",
   "records": [
     {
       "id": "verify-20260606-initial",
@@ -1057,6 +1057,21 @@
       },
       "result": "pending_review",
       "notes": "按维护者要求收录修狗TV。已查阅 GitHub README、GPL-3.0 许可与 API 元数据，确认 Windows 平台、TVBox 配置与 spider 插件兼容说明。Star 数为收录时快照，未安装测试播放功能。"
+    },
+    {
+      "id": "verify-20261211-meow-description",
+      "resource_ids": [
+        "github-com-72"
+      ],
+      "checked_at": "2026-12-11",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "metadata update"
+      },
+      "result": "pending_review",
+      "notes": "按维护者要求将猫窝 Meow 简介与短简介修改为“GPL3.0 开源跨端影视客户端宿主”，并同步添加至 zhuiju.me 开源项目；仅修改文案，未重新验证软件功能。"
     }
   ]
 }

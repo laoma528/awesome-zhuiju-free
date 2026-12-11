@@ -1134,6 +1134,21 @@
       },
       "result": "pending_review",
       "notes": "维护者要求将追影简介与短简介修改为“蓝光高清/无广告免费（需梯子）”，同步README与后台；未重新测试播放。"
+    },
+    {
+      "id": "verify-20261211-yxxq-summary-shortening",
+      "resource_ids": [
+        "yxxq25-cc-74"
+      ],
+      "checked_at": "2026-12-11",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "metadata update"
+      },
+      "result": "pending_review",
+      "notes": "按维护者要求，映像星球简介与短简介改为“蓝光高分电影剧集（@zuixindizhi001贡献）”，保留贡献者链接及四星评分。"
     }
   ]
 }

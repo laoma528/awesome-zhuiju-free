@@ -5796,8 +5796,8 @@
       "name": "101Movies",
       "url": "https://101movies.pages.dev/",
       "category": "online_video",
-      "summary": "开源免登录影视站，支持电视遥控与四位码同步",
-      "summary_short": "开源免登录影视站，支持电视遥控与四位码同步",
+      "summary": "开源免登录影视站（@dexterchock贡献）",
+      "summary_short": "开源免登录影视站（@dexterchock贡献）",
       "tags": [
         "在线影视"
       ],
@@ -5932,8 +5932,8 @@
       "name": "剧场tv",
       "url": "https://www.juchangtv.cc/",
       "category": "online_video",
-      "summary": "热门短剧与连载剧集（@zuixindizhi001贡献）",
-      "summary_short": "热门短剧与连载剧集（@zuixindizhi001贡献）",
+      "summary": "热门短剧与剧集（@zuixindizhi001贡献）",
+      "summary_short": "热门短剧与剧集（@zuixindizhi001贡献）",
       "tags": [
         "在线影视"
       ],

@@ -44,7 +44,7 @@
         "added_at": "2026-11-27"
       },
       "featured": true,
-      "featured_order": 1
+      "featured_order": 2
     },
     {
       "id": "haopianwang",
@@ -87,7 +87,7 @@
         "added_at": "2026-11-27"
       },
       "featured": true,
-      "featured_order": 1
+      "featured_order": 2
     },
     {
       "id": "kankanya",
@@ -130,7 +130,7 @@
         "added_at": "2026-10-23"
       },
       "featured": true,
-      "featured_order": 2
+      "featured_order": 3
     },
     {
       "id": "no-video",
@@ -5481,7 +5481,7 @@
         "added_at": "2026-10-10"
       },
       "featured": true,
-      "featured_order": 4
+      "featured_order": 5
     },
     {
       "id": "iptv-cqshushu-com-31",
@@ -5566,7 +5566,7 @@
         "added_at": "2026-10-10"
       },
       "featured": true,
-      "featured_order": 5
+      "featured_order": 6
     },
     {
       "id": "ys-cxkjg-cn-39",
@@ -5609,7 +5609,7 @@
         "added_at": "2026-10-10"
       },
       "featured": true,
-      "featured_order": 3
+      "featured_order": 4
     },
     {
       "id": "github-com-49",
@@ -5932,8 +5932,8 @@
       "name": "剧场tv",
       "url": "https://www.juchangtv.cc/",
       "category": "online_video",
-      "summary": "热门短剧与连载剧集免费在线剧场\n星级标为  5星",
-      "summary_short": "星级标为 5星",
+      "summary": "热门短剧与连载剧集（@zuixindizhi001贡献）",
+      "summary_short": "热门短剧与连载剧集（@zuixindizhi001贡献）",
       "tags": [
         "在线影视"
       ],
@@ -5945,11 +5945,11 @@
         ]
       },
       "scores": {
-        "more": 4,
-        "speed": 4,
-        "clean": 4,
-        "stable": 4,
-        "ease": 4
+        "more": 5,
+        "speed": 5,
+        "clean": 5,
+        "stable": 5,
+        "ease": 5
       },
       "risks": {
         "copyright": "high",
@@ -5959,15 +5959,16 @@
       },
       "verification": {
         "status": "caution",
-        "last_checked": "2026-12-10",
+        "last_checked": "2026-12-11",
         "method": "manual",
-        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-10，中国大陆。 维护者补充：星级标为  5星 提交者风险说明：站长自荐（已披露利益关系）；免费在线播放、无强制登录与诱导下载；请遵守当地法律法规。"
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-10，中国大陆。 维护者补充：星级标为  5星 提交者风险说明：站长自荐（已披露利益关系）；免费在线播放、无强制登录与诱导下载；请遵守当地法律法规。 维护者于2026-12-11明确要求五星、修正简介并置顶；非重新实测。"
       },
       "source": {
         "submitted_by": "@zuixindizhi001",
         "added_at": "2026-12-11"
       },
-      "featured": true
+      "featured": true,
+      "featured_order": 1
     },
     {
       "id": "github-com-72",
@@ -6061,6 +6062,48 @@
       "platforms": [
         "Android"
       ]
+    },
+    {
+      "id": "yxxq25-cc-74",
+      "name": "映像星球",
+      "url": "https://www.yxxq25.cc/",
+      "category": "online_video",
+      "summary": "蓝光高分电影海外剧极简在线影院（@zuixindizhi001贡献）",
+      "summary_short": "蓝光高分电影海外剧极简在线影院（@zuixindizhi001贡献）",
+      "tags": [
+        "在线影视"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-11",
+        "method": "manual",
+        "notes": "依据Issue #74及维护者2026-12-11要求补录，四星；原自动发布在推送阶段失败。仅核对提交资料，未重新测试播放。"
+      },
+      "source": {
+        "submitted_by": "@zuixindizhi001",
+        "added_at": "2026-12-11"
+      },
+      "featured": true
     }
   ]
 }

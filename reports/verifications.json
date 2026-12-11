@@ -1087,6 +1087,22 @@
       },
       "result": "pending_review",
       "notes": "按维护者要求，UU影视简介改为“精选高清影视资源”，支持平台 Android，排序位于 Animeko 下方。同步后台影视APP分类，补齐 SeleneTV、Kazumi、Animeko 和 UU影视，刷新核验顺序。未重新验证应用功能。"
+    },
+    {
+      "id": "verify-20261211-juchang-yxxq",
+      "resource_ids": [
+        "juchangtv-cc-76",
+        "yxxq25-cc-74"
+      ],
+      "checked_at": "2026-12-11",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "metadata update"
+      },
+      "result": "pending_review",
+      "notes": "维护者明确剧场tv五星、简介“热门短剧与连载剧集”并加实际提交者 @zuixindizhi001 贡献链接；README置顶，后台排序-2（原第一条多多影视为-1），刷新确认首位。映像星球补录为四星、简介加同一贡献者链接；按五星筛选规则仅收录README。未重新测试播放。"
     }
   ]
 }

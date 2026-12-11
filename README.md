@@ -123,7 +123,7 @@
 | [SA视频](<https://www.lsjys11.com/>) | 最新电影电视剧动漫综艺（可访问） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:sa-video -->🟢&#8288;可&#8288;访问<!-- /availability:sa-video --> | <!-- availability-date:sa-video -->2026&#8209;12&#8209;11<!-- /availability-date:sa-video --> |
 | [好好看](<https://www.hhkan2.com/>) | 4K高清Netflix新剧（可访问需梯子） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:haohaokan -->🔴&#8288;无法&#8288;访问<!-- /availability:haohaokan --> | <!-- availability-date:haohaokan -->2026&#8209;12&#8209;11<!-- /availability-date:haohaokan --> |
 | [蛋蛋魔法](<https://ddmf.net>) | 国内外热播剧，有福利伦理片（需梯子） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:ddmf -->🟡&#8288;访问&#8288;受限<!-- /availability:ddmf --> | <!-- availability-date:ddmf -->2026&#8209;12&#8209;11<!-- /availability-date:ddmf --> |
-| [APP影院](<https://www.appmovie.art>) | 国内外热播剧，纯净无广告 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:appmovie -->🟢&#8288;可&#8288;访问<!-- /availability:appmovie --> | <!-- availability-date:appmovie -->2026&#8209;12&#8209;11<!-- /availability-date:appmovie --> |
+| [APP影院](<https://www.appmovie.art>) | 国内外热播剧，纯净无广告 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:appmovie -->🟡&#8288;访问&#8288;受限<!-- /availability:appmovie --> | <!-- availability-date:appmovie -->2026&#8209;12&#8209;11<!-- /availability-date:appmovie --> |
 | [Auete影视](<https://www.aeete.com>) | 蓝光超清精品影视，发布页auete.pro | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:auete-video -->🟢&#8288;可&#8288;访问<!-- /availability:auete-video --> | <!-- availability-date:auete-video -->2026&#8209;12&#8209;11<!-- /availability-date:auete-video --> |
 | [电影人生](<https://dyrs.tv>) | 高清电影在线观看 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:dyrs -->🟢&#8288;可&#8288;访问<!-- /availability:dyrs --> | <!-- availability-date:dyrs -->2026&#8209;12&#8209;11<!-- /availability-date:dyrs --> |
 | [奈飞工厂](<https://www.netflixgc.com>) | 最新美剧，无广告（需梯子） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:netflixgc -->🟡&#8288;访问&#8288;受限<!-- /availability:netflixgc --> | <!-- availability-date:netflixgc -->2026&#8209;12&#8209;11<!-- /availability-date:netflixgc --> |
@@ -167,42 +167,42 @@
       <td>安卓影视APP下载合集</td>
       <td align="center">Android</td>
       <td align="center" nowrap><!-- availability:android-yingshi-app -->🟢&#8288;可&#8288;访问<!-- /availability:android-yingshi-app --></td>
-      <td align="center" nowrap><!-- availability-date:android-yingshi-app -->2026&#8209;11&#8209;01<!-- /availability-date:android-yingshi-app --></td>
+      <td align="center" nowrap><!-- availability-date:android-yingshi-app -->2026&#8209;12&#8209;11<!-- /availability-date:android-yingshi-app --></td>
     </tr>
     <tr>
       <td nowrap><a href="https://b.zhuiju.me/p/23" target="_blank" rel="noopener noreferrer">苹果iOS影视APP</a></td>
       <td>苹果iOS可用APP合集</td>
       <td align="center">iOS</td>
       <td align="center" nowrap><!-- availability:ios-yingshi-app -->🟢&#8288;可&#8288;访问<!-- /availability:ios-yingshi-app --></td>
-      <td align="center" nowrap><!-- availability-date:ios-yingshi-app -->2026&#8209;11&#8209;01<!-- /availability-date:ios-yingshi-app --></td>
+      <td align="center" nowrap><!-- availability-date:ios-yingshi-app -->2026&#8209;12&#8209;11<!-- /availability-date:ios-yingshi-app --></td>
     </tr>
     <tr>
       <td nowrap><a href="https://b.zhuiju.me/p/4" target="_blank" rel="noopener noreferrer">SeleneTV</a></td>
       <td>跨平台 MoonTV 客户端</td>
       <td align="center">Android / iOS / macOS / Windows</td>
       <td align="center" nowrap><!-- availability:selenetv-app -->🟢&#8288;可&#8288;访问<!-- /availability:selenetv-app --></td>
-      <td align="center" nowrap><!-- availability-date:selenetv-app -->2026&#8209;11&#8209;01<!-- /availability-date:selenetv-app --></td>
+      <td align="center" nowrap><!-- availability-date:selenetv-app -->2026&#8209;12&#8209;11<!-- /availability-date:selenetv-app --></td>
     </tr>
     <tr>
       <td nowrap><a href="https://kazumi.app/download" target="_blank" rel="noopener noreferrer">Kazumi</a></td>
       <td>免费无广告/在线番剧</td>
       <td align="center">Android / iOS / Windows / macOS / HarmonyOS</td>
       <td align="center" nowrap><!-- availability:kazumi -->🟢&#8288;可&#8288;访问<!-- /availability:kazumi --></td>
-      <td align="center" nowrap><!-- availability-date:kazumi -->2026&#8209;11&#8209;01<!-- /availability-date:kazumi --></td>
+      <td align="center" nowrap><!-- availability-date:kazumi -->2026&#8209;12&#8209;11<!-- /availability-date:kazumi --></td>
     </tr>
     <tr>
       <td nowrap><a href="https://animeko.org/downloads/" target="_blank" rel="noopener noreferrer">Animeko</a></td>
       <td>在线弹幕追番平台</td>
       <td align="center">Android / Windows / macOS / Linux / iOS</td>
       <td align="center" nowrap><!-- availability:animeko-app -->🟢&#8288;可&#8288;访问<!-- /availability:animeko-app --></td>
-      <td align="center" nowrap><!-- availability-date:animeko-app -->2026&#8209;11&#8209;01<!-- /availability-date:animeko-app --></td>
+      <td align="center" nowrap><!-- availability-date:animeko-app -->2026&#8209;12&#8209;11<!-- /availability-date:animeko-app --></td>
     </tr>
     <tr>
       <td nowrap><a href="https://uulook.top/" target="_blank" rel="noopener noreferrer">UU影视</a></td>
       <td>精选高清影视资源</td>
       <td align="center">Android</td>
-      <td align="center" nowrap><!-- availability:uulook-top-70 -->⚪&#8288;未&#8288;检测<!-- /availability:uulook-top-70 --></td>
-      <td align="center" nowrap><!-- availability-date:uulook-top-70 -->未检测<!-- /availability-date:uulook-top-70 --></td>
+      <td align="center" nowrap><!-- availability:uulook-top-70 -->🟢&#8288;可&#8288;访问<!-- /availability:uulook-top-70 --></td>
+      <td align="center" nowrap><!-- availability-date:uulook-top-70 -->2026&#8209;12&#8209;11<!-- /availability-date:uulook-top-70 --></td>
     </tr>
   </tbody>
 </table>

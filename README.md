@@ -163,46 +163,46 @@
   </thead>
   <tbody>
     <tr>
-      <td nowrap><a href="https://uulook.top/" target="_blank" rel="noopener noreferrer">UU影视</a></td>
-      <td>精选高清影视资源，涵盖电影、剧集、综艺，内容持续更新不断线。 智能预缓存引擎，秒</td>
-      <td align="center">未注明</td>
-      <td align="center" nowrap><!-- availability:uulook-top-70 -->🟢&#8288;可&#8288;访问<!-- /availability:uulook-top-70 --></td>
-      <td align="center" nowrap><!-- availability-date:uulook-top-70 -->2026&#8209;12&#8209;11<!-- /availability-date:uulook-top-70 --></td>
-    </tr>
-    <tr>
       <td nowrap><a href="https://b.zhuiju.me/p/27" target="_blank" rel="noopener noreferrer">安卓Android影视APP</a></td>
       <td>安卓影视APP下载合集</td>
       <td align="center">Android</td>
       <td align="center" nowrap><!-- availability:android-yingshi-app -->🟢&#8288;可&#8288;访问<!-- /availability:android-yingshi-app --></td>
-      <td align="center" nowrap><!-- availability-date:android-yingshi-app -->2026&#8209;12&#8209;11<!-- /availability-date:android-yingshi-app --></td>
+      <td align="center" nowrap><!-- availability-date:android-yingshi-app -->2026&#8209;11&#8209;01<!-- /availability-date:android-yingshi-app --></td>
     </tr>
     <tr>
       <td nowrap><a href="https://b.zhuiju.me/p/23" target="_blank" rel="noopener noreferrer">苹果iOS影视APP</a></td>
       <td>苹果iOS可用APP合集</td>
       <td align="center">iOS</td>
       <td align="center" nowrap><!-- availability:ios-yingshi-app -->🟢&#8288;可&#8288;访问<!-- /availability:ios-yingshi-app --></td>
-      <td align="center" nowrap><!-- availability-date:ios-yingshi-app -->2026&#8209;12&#8209;11<!-- /availability-date:ios-yingshi-app --></td>
+      <td align="center" nowrap><!-- availability-date:ios-yingshi-app -->2026&#8209;11&#8209;01<!-- /availability-date:ios-yingshi-app --></td>
     </tr>
     <tr>
       <td nowrap><a href="https://b.zhuiju.me/p/4" target="_blank" rel="noopener noreferrer">SeleneTV</a></td>
       <td>跨平台 MoonTV 客户端</td>
       <td align="center">Android / iOS / macOS / Windows</td>
       <td align="center" nowrap><!-- availability:selenetv-app -->🟢&#8288;可&#8288;访问<!-- /availability:selenetv-app --></td>
-      <td align="center" nowrap><!-- availability-date:selenetv-app -->2026&#8209;12&#8209;11<!-- /availability-date:selenetv-app --></td>
+      <td align="center" nowrap><!-- availability-date:selenetv-app -->2026&#8209;11&#8209;01<!-- /availability-date:selenetv-app --></td>
     </tr>
     <tr>
       <td nowrap><a href="https://kazumi.app/download" target="_blank" rel="noopener noreferrer">Kazumi</a></td>
       <td>免费无广告/在线番剧</td>
       <td align="center">Android / iOS / Windows / macOS / HarmonyOS</td>
       <td align="center" nowrap><!-- availability:kazumi -->🟢&#8288;可&#8288;访问<!-- /availability:kazumi --></td>
-      <td align="center" nowrap><!-- availability-date:kazumi -->2026&#8209;12&#8209;11<!-- /availability-date:kazumi --></td>
+      <td align="center" nowrap><!-- availability-date:kazumi -->2026&#8209;11&#8209;01<!-- /availability-date:kazumi --></td>
     </tr>
     <tr>
       <td nowrap><a href="https://animeko.org/downloads/" target="_blank" rel="noopener noreferrer">Animeko</a></td>
       <td>在线弹幕追番平台</td>
       <td align="center">Android / Windows / macOS / Linux / iOS</td>
       <td align="center" nowrap><!-- availability:animeko-app -->🟢&#8288;可&#8288;访问<!-- /availability:animeko-app --></td>
-      <td align="center" nowrap><!-- availability-date:animeko-app -->2026&#8209;12&#8209;11<!-- /availability-date:animeko-app --></td>
+      <td align="center" nowrap><!-- availability-date:animeko-app -->2026&#8209;11&#8209;01<!-- /availability-date:animeko-app --></td>
+    </tr>
+    <tr>
+      <td nowrap><a href="https://uulook.top/" target="_blank" rel="noopener noreferrer">UU影视</a></td>
+      <td>精选高清影视资源</td>
+      <td align="center">Android</td>
+      <td align="center" nowrap><!-- availability:uulook-top-70 -->⚪&#8288;未&#8288;检测<!-- /availability:uulook-top-70 --></td>
+      <td align="center" nowrap><!-- availability-date:uulook-top-70 -->未检测<!-- /availability-date:uulook-top-70 --></td>
     </tr>
   </tbody>
 </table>

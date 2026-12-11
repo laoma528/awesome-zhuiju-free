@@ -1293,7 +1293,8 @@
         "submitted_by": "maintainer",
         "added_at": "2026-07-10"
       },
-      "featured": true
+      "featured": true,
+      "featured_order": 5
     },
     {
       "id": "kazumi",
@@ -1350,7 +1351,8 @@
         "submitted_by": "maintainer",
         "added_at": "2026-07-11"
       },
-      "featured": true
+      "featured": true,
+      "featured_order": 4
     },
     {
       "id": "selenetv-app",
@@ -1405,7 +1407,8 @@
         "submitted_by": "maintainer",
         "added_at": "2026-07-12"
       },
-      "featured": true
+      "featured": true,
+      "featured_order": 3
     },
     {
       "id": "ios-yingshi-app",
@@ -1453,7 +1456,8 @@
         "submitted_by": "maintainer",
         "added_at": "2026-09-13"
       },
-      "featured": true
+      "featured": true,
+      "featured_order": 2
     },
     {
       "id": "android-yingshi-app",
@@ -1502,7 +1506,8 @@
         "submitted_by": "maintainer",
         "added_at": "2026-11-01"
       },
-      "featured": true
+      "featured": true,
+      "featured_order": 1
     },
     {
       "id": "zimuku",
@@ -6016,8 +6021,8 @@
       "name": "UU影视",
       "url": "https://uulook.top/",
       "category": "video_app",
-      "summary": "- 精选高清影视资源，涵盖电影、剧集、综艺，内容持续更新不断线。\n- 智能预缓存引擎，秒开不卡顿，即使网速波动也保持流畅播放。\n- 支持从不同的站点加载视频，按照不同的网络条件推荐更优的资源。\n- 零广告骚扰，无捆绑安装，不收集无关隐私，体验干净纯粹。\n- 间模式，可跟随系统变换模式，保护强光对眼睛的刺激。",
-      "summary_short": "精选高清影视资源，涵盖电影、剧集、综艺，内容持续更新不断线。 智能预缓存引擎，秒",
+      "summary": "精选高清影视资源",
+      "summary_short": "精选高清影视资源",
       "tags": [
         "影视APP"
       ],
@@ -6051,7 +6056,11 @@
         "submitted_by": "@shocklele",
         "added_at": "2026-12-11"
       },
-      "featured": true
+      "featured": true,
+      "featured_order": 6,
+      "platforms": [
+        "Android"
+      ]
     }
   ]
 }

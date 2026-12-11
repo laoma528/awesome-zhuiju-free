@@ -1072,6 +1072,21 @@
       },
       "result": "pending_review",
       "notes": "按维护者要求将猫窝 Meow 简介与短简介修改为“GPL3.0 开源跨端影视客户端宿主”，并同步添加至 zhuiju.me 开源项目；仅修改文案，未重新验证软件功能。"
+    },
+    {
+      "id": "verify-20261211-uu-description-platform-order",
+      "resource_ids": [
+        "uulook-top-70"
+      ],
+      "checked_at": "2026-12-11",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "metadata update"
+      },
+      "result": "pending_review",
+      "notes": "按维护者要求，UU影视简介改为“精选高清影视资源”，支持平台 Android，排序位于 Animeko 下方。同步后台影视APP分类，补齐 SeleneTV、Kazumi、Animeko 和 UU影视，刷新核验顺序。未重新验证应用功能。"
     }
   ]
 }

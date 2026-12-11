@@ -5963,6 +5963,53 @@
         "added_at": "2026-12-11"
       },
       "featured": true
+    },
+    {
+      "id": "github-com-72",
+      "name": "猫窝 Meow",
+      "url": "https://github.com/upchr/meow",
+      "category": "open_source",
+      "summary": "GPL-3.0 开源跨端影视客户端宿主，TV/手机/PC/NAS 同源同进度。",
+      "summary_short": "GPL3.0 开源跨端影视客户端宿主，TV/手机/PC/NAS 同源同进度。",
+      "tags": [
+        "开源项目"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "unknown",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "low"
+      },
+      "verification": {
+        "status": "recommended",
+        "last_checked": "2026-12-08",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-08，中国大陆。 提交者风险说明：- 广告/跳转/诱导下载：无。项目不含任何影视内容或站点数据，不内置任何 APK 下载诱导。\n- 隐私：不需要登录，不收集账号信息；后端地址与源配置均由用户自行导入。\n- 版权：本项目是空壳播放器，内容全部来自用户自行导入的第三方源，项目本身不提供任何资源。\n- 支付：无付费、无捐赠入口。\n- 说明：源码完全公开可审计（GPL-3.0），Release 包由 GitHub Actions 从公开源码构建。"
+      },
+      "source": {
+        "submitted_by": "@upchr",
+        "added_at": "2026-12-11"
+      },
+      "featured": true,
+      "github": {
+        "full_name": "upchr/meow",
+        "stars": 39,
+        "pushed_at": "2026-12-11T08:05:39Z"
+      }
     }
   ]
 }

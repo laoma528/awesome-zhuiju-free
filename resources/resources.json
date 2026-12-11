@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-11",
   "resources": [
     {
       "id": "duoduo-yingshi",
@@ -4278,11 +4278,17 @@
       "category": "player",
       "summary": "空壳安装包大合集，长期更新",
       "summary_short": "空壳安装包大合集，长期更新",
-      "tags": ["TVBox", "影视仓", "Android TV"],
+      "tags": [
+        "TVBox",
+        "影视仓",
+        "Android TV"
+      ],
       "access": {
         "requires_login": false,
         "free_level": "unknown",
-        "regions": ["GLOBAL"]
+        "regions": [
+          "GLOBAL"
+        ]
       },
       "scores": {
         "more": 5,
@@ -5915,6 +5921,48 @@
         "stars": 195,
         "pushed_at": "2026-12-06T02:17:16Z"
       }
+    },
+    {
+      "id": "juchangtv-cc-76",
+      "name": "剧场tv",
+      "url": "https://www.juchangtv.cc/",
+      "category": "online_video",
+      "summary": "热门短剧与连载剧集免费在线剧场\n星级标为  5星",
+      "summary_short": "星级标为 5星",
+      "tags": [
+        "在线影视"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-10",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-10，中国大陆。 维护者补充：星级标为  5星 提交者风险说明：站长自荐（已披露利益关系）；免费在线播放、无强制登录与诱导下载；请遵守当地法律法规。"
+      },
+      "source": {
+        "submitted_by": "@zuixindizhi001",
+        "added_at": "2026-12-11"
+      },
+      "featured": true
     }
   ]
 }

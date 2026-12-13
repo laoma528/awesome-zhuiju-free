@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-13",
   "resources": [
     {
       "id": "duoduo-yingshi",
@@ -4447,6 +4447,49 @@
       "source": {
         "submitted_by": "@moeyukisako",
         "added_at": "2026-07-19"
+      },
+      "featured": true
+    },
+    {
+      "id": "gy4k",
+      "name": "4k观影",
+      "url": "https://gy4k.top",
+      "category": "magnet_search",
+      "summary": "免费磁力链接电影下载",
+      "summary_short": "免费磁力链接电影下载",
+      "tags": [
+        "磁力",
+        "电影"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 5,
+        "speed": 5,
+        "clean": 5,
+        "stable": 5,
+        "ease": 5
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-13",
+        "method": "manual",
+        "notes": "按维护者提供的信息收录，推荐指数 5 星。"
+      },
+      "source": {
+        "submitted_by": "maintainer",
+        "added_at": "2026-12-13"
       },
       "featured": true
     },

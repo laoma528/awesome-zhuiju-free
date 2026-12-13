@@ -2632,6 +2632,49 @@
       "featured_order": 15
     },
     {
+      "id": "gy4k",
+      "name": "4k观影",
+      "url": "https://gy4k.top",
+      "category": "magnet_search",
+      "summary": "免费磁力链接电影下载",
+      "summary_short": "免费磁力链接电影下载",
+      "tags": [
+        "磁力",
+        "电影"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 5,
+        "speed": 5,
+        "clean": 5,
+        "stable": 5,
+        "ease": 5
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-13",
+        "method": "manual",
+        "notes": "按维护者提供的信息收录，推荐指数 5 星。"
+      },
+      "source": {
+        "submitted_by": "maintainer",
+        "added_at": "2026-12-13"
+      },
+      "featured": true
+    },
+    {
       "id": "juhebd",
       "name": "BD影视聚合",
       "url": "https://www.juhebd.com/",
@@ -4451,49 +4494,6 @@
       "featured": true
     },
     {
-      "id": "gy4k",
-      "name": "4k观影",
-      "url": "https://gy4k.top",
-      "category": "magnet_search",
-      "summary": "免费磁力链接电影下载",
-      "summary_short": "免费磁力链接电影下载",
-      "tags": [
-        "磁力",
-        "电影"
-      ],
-      "access": {
-        "requires_login": false,
-        "free_level": "unknown",
-        "regions": [
-          "GLOBAL"
-        ]
-      },
-      "scores": {
-        "more": 5,
-        "speed": 5,
-        "clean": 5,
-        "stable": 5,
-        "ease": 5
-      },
-      "risks": {
-        "copyright": "high",
-        "safety": "medium",
-        "privacy": "unknown",
-        "payment": "unknown"
-      },
-      "verification": {
-        "status": "caution",
-        "last_checked": "2026-12-13",
-        "method": "manual",
-        "notes": "按维护者提供的信息收录，推荐指数 5 星。"
-      },
-      "source": {
-        "submitted_by": "maintainer",
-        "added_at": "2026-12-13"
-      },
-      "featured": true
-    },
-    {
       "id": "github-com-12",
       "name": "sky-tv",
       "url": "https://github.com/sky22333/sky-tv",
@@ -6104,6 +6104,53 @@
       "featured_order": 6,
       "platforms": [
         "Android"
+      ]
+    },
+    {
+      "id": "dahuangya",
+      "name": "大黄鸭影院",
+      "url": "https://dahuangya.cc/",
+      "category": "video_app",
+      "summary": "老白宣称永久免费",
+      "summary_short": "老白宣称永久免费",
+      "tags": [
+        "影视APP"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 3,
+        "speed": 3,
+        "clean": 3,
+        "stable": 3,
+        "ease": 3
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-13",
+        "method": "manual",
+        "notes": "官网提供安卓和 iOS 安装包入口，未测试安装。"
+      },
+      "source": {
+        "submitted_by": "maintainer",
+        "added_at": "2026-12-13"
+      },
+      "featured": true,
+      "featured_order": 7,
+      "platforms": [
+        "Android",
+        "iOS"
       ]
     },
     {

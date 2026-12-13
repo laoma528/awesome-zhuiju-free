@@ -23,7 +23,7 @@
 <p align="center">
   <a href="https://zhuiju.me"><img src="https://img.shields.io/badge/网站-zhuiju.me-0A66C2?style=flat-square" alt="网站 zhuiju.me" height="24"></a>
   <!-- resource-count:start -->
-<a href="resources/resources.json"><img src="https://img.shields.io/badge/已收录-135_个资源-00A98F?style=flat-square" alt="已收录 135 个资源" height="24"></a>
+<a href="resources/resources.json"><img src="https://img.shields.io/badge/已收录-136_个资源-00A98F?style=flat-square" alt="已收录 136 个资源" height="24"></a>
 <!-- resource-count:end -->
   <a href="https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--12--13-00B4D8?style=flat-square" alt="检测时间 2026-12-13" height="24"></a>
   <a href="https://github.com/laoma528/awesome-zhuiju-free/stargazers"><img src="https://img.shields.io/github/stars/laoma528/awesome-zhuiju-free?style=flat-square&label=Stars&color=F7B801" alt="GitHub Stars" height="24"></a>
@@ -76,7 +76,7 @@
 <!-- featured-resources:start -->
 <p align="center">
   <a href="#在线影视"><img src="https://img.shields.io/badge/在线影视-46-0A66C2?style=flat-square" alt="在线影视"></a>
-  <a href="#影视app"><img src="https://img.shields.io/badge/影视APP-6-00A98F?style=flat-square" alt="影视APP"></a>
+  <a href="#影视app"><img src="https://img.shields.io/badge/影视APP-7-00A98F?style=flat-square" alt="影视APP"></a>
   <a href="#网盘资源搜索"><img src="https://img.shields.io/badge/网盘搜索-4-4285F4?style=flat-square" alt="网盘资源搜索"></a>
   <a href="#磁力-bt"><img src="https://img.shields.io/badge/磁力%26_BT-17-F7B801?style=flat-square" alt="磁力& BT"></a>
   <a href="#字幕资源"><img src="https://img.shields.io/badge/字幕资源-4-6F42C1?style=flat-square" alt="字幕资源"></a>
@@ -204,6 +204,13 @@
       <td align="center">Android</td>
       <td align="center" nowrap><!-- availability:uulook-top-70 -->🟢&#8288;可&#8288;访问<!-- /availability:uulook-top-70 --></td>
       <td align="center" nowrap><!-- availability-date:uulook-top-70 -->2026&#8209;12&#8209;13<!-- /availability-date:uulook-top-70 --></td>
+    </tr>
+    <tr>
+      <td nowrap><a href="https://dahuangya.cc/" target="_blank" rel="noopener noreferrer">大黄鸭影院</a></td>
+      <td>老白宣称永久免费</td>
+      <td align="center">Android / iOS</td>
+      <td align="center" nowrap><!-- availability:dahuangya -->⚪&#8288;未&#8288;检测<!-- /availability:dahuangya --></td>
+      <td align="center" nowrap><!-- availability-date:dahuangya -->未检测<!-- /availability-date:dahuangya --></td>
     </tr>
   </tbody>
 </table>

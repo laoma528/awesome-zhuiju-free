@@ -260,6 +260,7 @@
 | [射手网(伪)](<https://assrt.net>) | 字幕下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:assrt -->🟢&#8288;可&#8288;访问<!-- /availability:assrt --> | <!-- availability-date:assrt -->2026&#8209;12&#8209;14<!-- /availability-date:assrt --> |
 | [SubHD](<https://subhd.tv>) | 分享下载字幕平台 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:subhd -->🟢&#8288;可&#8288;访问<!-- /availability:subhd --> | <!-- availability-date:subhd -->2026&#8209;12&#8209;14<!-- /availability-date:subhd --> |
 | [Mimi](<https://github.com/yuxino/mimi>) | 开源免费，看生肉实时出双语字幕 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:github-com-66 -->🟢&#8288;可&#8288;访问<!-- /availability:github-com-66 --> | <!-- availability-date:github-com-66 -->2026&#8209;12&#8209;14<!-- /availability-date:github-com-66 --> |
+| [WinkLingo 扩展](<https://winklingo.com/zh/ext>) | 开源理念免费扩展 V7.2.0，看 YouTube 实时叠加双语字幕与原声例句库 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟 | 🟢&#8288;可&#8288;访问 | 2026&#8209;12&#8209;14 |
 
 <p align="right"><a href="#精选资源">返回分类导航</a></p>
 

@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-18",
   "resources": [
     {
       "id": "duoduo-yingshi",
@@ -6192,6 +6192,48 @@
       "source": {
         "submitted_by": "@zuixindizhi001",
         "added_at": "2026-12-11"
+      },
+      "featured": true
+    },
+    {
+      "id": "juxiaoman-com-77",
+      "name": "剧小满",
+      "url": "https://juxiaoman.com/",
+      "category": "online_video",
+      "summary": "AI短剧漫剧全集免费在线看",
+      "summary_short": "AI短剧漫剧全集免费在线看",
+      "tags": [
+        "在线影视"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-12",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-12，中国大陆。 提交者风险说明：现140部1623集，每日更新。本人是该站运营方，特此披露推广/利益关系。网站免费在线观看、手机打开即看，无需下载App；广告、跳转、隐私、版权与支付情况请维护者实测核验。联系邮箱：kf@juxiaoman.com"
+      },
+      "source": {
+        "submitted_by": "@marksixdata",
+        "added_at": "2026-12-18"
       },
       "featured": true
     }

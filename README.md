@@ -233,9 +233,9 @@
 
 | 资源 | 简介 | 推荐指数 | 状态 | 检测时间 |
 | --- | --- | :---: | :---: | :---: |
+| [BtGoogle](<https://btgoogle.com/>) | 成人18禁 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:btgoogle -->⚪&#8288;未&#8288;检测<!-- /availability:btgoogle --> | <!-- availability-date:btgoogle -->未检测<!-- /availability-date:btgoogle --> |
 | [4k观影](<https://gy4k.top>) | 免费磁力链接电影下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:gy4k -->🟢&#8288;可&#8288;访问<!-- /availability:gy4k --> | <!-- availability-date:gy4k -->2026&#8209;12&#8209;19<!-- /availability-date:gy4k --> |
 | [BD影视聚合](<https://www.juhebd.com/>) | 最新高清电影电视剧下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:juhebd -->🟡&#8288;访问&#8288;受限<!-- /availability:juhebd --> | <!-- availability-date:juhebd -->2026&#8209;12&#8209;19<!-- /availability-date:juhebd --> |
-| [BD电影首发](<https://www.bdflixs.com/>) | 4K蓝光高清电影更新 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:bdflixs -->🔴&#8288;无法&#8288;访问<!-- /availability:bdflixs --> | <!-- availability-date:bdflixs -->2026&#8209;12&#8209;19<!-- /availability-date:bdflixs --> |
 | [找电影时光](<https://www.ldysg.win/>) | 影视高清晰无水印下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:ldysg -->🟢&#8288;可&#8288;访问<!-- /availability:ldysg --> | <!-- availability-date:ldysg -->2026&#8209;12&#8209;19<!-- /availability-date:ldysg --> |
 | [磁力帝](<https://www.cld123.com>) | 地址发布页cldi.top | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:cilidi -->🟡&#8288;访问&#8288;受限<!-- /availability:cilidi --> | <!-- availability-date:cilidi -->2026&#8209;12&#8209;19<!-- /availability-date:cilidi --> |
 | [SeedHub](<https://sidhub.cc/>) | 影视&动漫分享，页面纯净、无广告 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:sidhub-cc-7 -->🟡&#8288;访问&#8288;受限<!-- /availability:sidhub-cc-7 --> | <!-- availability-date:sidhub-cc-7 -->2026&#8209;12&#8209;19<!-- /availability-date:sidhub-cc-7 --> |

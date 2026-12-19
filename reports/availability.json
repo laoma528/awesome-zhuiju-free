@@ -604,17 +604,6 @@
       "error": null
     },
     {
-      "resource_id": "bdflixs",
-      "url": "https://www.bdflixs.com/",
-      "status": "unreachable",
-      "http_status": null,
-      "final_url": null,
-      "response_ms": 30001,
-      "checked_at": "2026-12-19T01:11:32.579Z",
-      "attempts": 2,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
       "resource_id": "ldysg",
       "url": "https://www.ldysg.win/",
       "status": "reachable",

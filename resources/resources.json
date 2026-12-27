@@ -2215,13 +2215,13 @@
         "status": "temporarily_unavailable",
         "last_checked": "2026-12-27",
         "method": "manual",
-        "notes": "用户提交的影视仓配置地址，按 5 星收录；配置内容、接口稳定性、版权状态与安全风险需要用户自行判断，并由后续自动检测刷新可访问状态。 2026-12-27：仓库自动检测显示原配置接口重定向到 macroeco.top 同路径并返回 HTTP 404，标记暂时失效，原地址及评分保留。"
+        "notes": "用户提交的影视仓配置地址，按 5 星收录；配置内容、接口稳定性、版权状态与安全风险需要用户自行判断，并由后续自动检测刷新可访问状态。 2026-12-27：仓库自动检测显示原配置接口重定向到 macroeco.top 同路径并返回 HTTP 404，标记暂时失效，原地址及评分保留。 同日维护者进一步确认撤下失效 TVBox 接口的精选展示，保留原始记录。"
       },
       "source": {
         "submitted_by": "maintainer",
         "added_at": "2026-10-17"
       },
-      "featured": true,
+      "featured": false,
       "featured_order": 9
     },
     {

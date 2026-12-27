@@ -1164,6 +1164,21 @@
       },
       "result": "temporarily_unavailable",
       "notes": "原 TVBox 配置接口重定向到其他域名同路径后返回 HTTP 404，标记暂时失效，保留原 URL、评分及历史；未验证新地址。"
+    },
+    {
+      "id": "verify-20261227-chuangxiang-tvbox-withdrawal",
+      "resource_ids": [
+        "chuang-xiang-ying-shi-tvbox"
+      ],
+      "checked_at": "2026-12-27",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "maintenance decision based on existing recorded 404"
+      },
+      "result": "removed",
+      "notes": "维护者进一步确认撤下创享影视失效 TVBox 接口的精选展示；保留原 URL、原评分、来源和历史验证记录。"
     }
   ]
 }

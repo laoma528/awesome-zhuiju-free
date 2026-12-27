@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-27",
   "records": [
     {
       "id": "verify-20260606-initial",
@@ -1134,6 +1134,36 @@
       },
       "result": "pending_review",
       "notes": "按维护者要求，映像星球简介与短简介改为“蓝光高分电影剧集（@zuixindizhi001贡献）”，保留贡献者链接及四星评分。"
+    },
+    {
+      "id": "verify-20261227-chuangxiang-issue-96-online",
+      "resource_ids": [
+        "ys-cxkjg-cn-39"
+      ],
+      "checked_at": "2026-12-27",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "review of repository daily availability records and issue #96"
+      },
+      "result": "removed",
+      "notes": "Issue #96 报告创享影视主页跳转至其他域名；12 月 19–27 日自动检测连续记录目标域名 macroeco.top 返回 HTTP 200，非原域名可用证明。维护者确认暂撤在线影视精选，留存原 URL、评分、贡献信息。未独立复测播放或确认域名迁移。"
+    },
+    {
+      "id": "verify-20261227-chuangxiang-tvbox-404",
+      "resource_ids": [
+        "chuang-xiang-ying-shi-tvbox"
+      ],
+      "checked_at": "2026-12-27",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "review of repository daily availability records"
+      },
+      "result": "temporarily_unavailable",
+      "notes": "原 TVBox 配置接口重定向到其他域名同路径后返回 HTTP 404，标记暂时失效，保留原 URL、评分及历史；未验证新地址。"
     }
   ]
 }
